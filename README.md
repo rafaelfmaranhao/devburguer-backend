@@ -12,6 +12,6 @@ uvicorn main:app --reload
 
 Uma vez iniciado o server pode ser acessado pela porta `http://localhost:8000/`.
 
-## Documentation
+## Documentação
 
 Documentação interativa com Swagger UI, veja `http://localhost:8000/docs`
