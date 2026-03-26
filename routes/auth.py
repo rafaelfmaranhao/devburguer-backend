@@ -20,7 +20,7 @@ class LoginResposta(BaseModel):
     nome: str
 
 
-@router.post("/login/", response_model=LoginResposta)
+@router.post("/login", response_model=LoginResposta)
 def login(dados: LoginDados, db: Session = Depends(get_db)):
     usuario = db.query(models.Usuario).filter(models.Usuario.email == dados.email).first()
 
